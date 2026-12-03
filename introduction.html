@@ -1,0 +1,442 @@
+
+<HTML>
+
+<HEAD>
+	<TITLE> MY SLAM BOOK </TITLE>
+	<style>
+
+		body {
+			background-image: url("https://i.pinimg.com/originals/40/2f/ee/402fee46569bca8a18c75c045d6c96f5.gif");
+			height: 1400px;
+			background-repeat: no-repeat;
+			background-size: cover;
+		}
+
+		.content {
+			width: 1200px;
+			height: 1200px;
+			position: absolute;
+			top: 70px;
+			margin: 50px;
+			border-style: groove;
+			border-width: 10px;
+		}
+
+		.bgcolor {
+			background: linear-gradient( rgb(152, 167, 101), rgb(239, 245, 217));
+			opacity: 75%;
+			width: 1200px;
+			height: 1200px;
+			position: absolute;
+			left: -50px;
+			top: -50px;
+			margin: 50px;
+		}
+
+		.sidebar {
+			position: absolute;
+			left: 0px;
+			width: 450px;
+			height: 1200px;
+		}
+
+
+		.title {
+			position: absolute;
+			left: 58px;
+			top: 20px;
+			background-color: rgb(65, 42, 42);
+			opacity: 90%;
+			border: 4px solid rgb(88, 100, 88);
+			border-radius: 30px;
+			width: 1167px;
+			height: 70px;
+			z-index: 2;
+			padding-left: 30px;
+			font-family: Brush Script MT, Brush Script Std, cursive;
+			z-index: 100;
+			text-align: center;
+			align-content: center;
+			align-content: center;
+			display: flex;
+			
+		}
+
+		.title h1 {
+			text-shadow: 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6, 0 0 60px #ff4da6, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+			color: rgb(240, 212, 212);
+		}
+
+		p, big, small {
+			font-size: large;
+			font-family: Andale Mono, monospace;
+		}
+
+		h1 {
+			font-family: Courier, monospace;
+			color: rgb(65, 39, 39);
+		}
+
+		.aboutme {
+			background-color: rgb(250, 215, 221);
+			width: 32%;
+			height: 35%;
+			padding: 20px 20px;
+			padding-top: 2px;
+			border-style:solid;
+			border-width: 3px;
+			border-color: rgba(138, 100, 106, 0.767);
+			position: absolute;
+			top: 32%;
+			left: 1%;
+
+		}
+
+		.photo-of-me img:first-child {
+			position: absolute;
+			left: 15px;
+			width: 320px;
+			height: 320px;
+			object-fit: cover;
+			transform: rotate(-4deg);
+			border-style: solid;
+			border-color: rgb(78, 62, 51);
+			border-width: 6px;
+
+		}
+
+		.photo-of-me img:first-child:hover {
+			z-index: 5;
+		}
+		
+		.photo-of-me img:nth-child(2) {
+			position: absolute;
+			left: 60px;
+			width: 320px;
+			height: 320px;
+			object-fit: cover;	
+			border-style: solid;
+			border-color: rgb(78, 62, 51);
+			border-width: 6px;
+
+		}
+
+		.photo-of-me img:nth-child(2):hover {
+			z-index: 5;
+		}
+
+		.photo-of-me img:last-child {
+			position: absolute;
+			left: 120px;
+			width: 320px;
+			height: 320px;
+			border-style: solid;
+			border-color: rgb(78, 62, 51);
+			border-width: 6px;
+			object-fit: cover;
+			transform: rotate(4deg);
+			
+		}
+
+		.photo-of-me img:last-child {
+			z-index: 4;
+		}
+
+		.favorites {
+			background-color: rgb(250, 215, 221);
+			width: 25%;
+			height: 34%;
+			padding: 20px 20px;
+			padding-top: 2px;
+			border: dotted 1px rgba(138, 100, 106, 0.767);
+			position: absolute;
+			right: 33%;
+			top: 32%;
+		}
+		.firsts {
+			background-color: rgb(250, 215, 221);
+			width: 25%;
+			height: 18%;
+			padding: 20px 20px;
+			padding-top: 2px;
+			border: dotted 1px rgba(138, 100, 106, 0.767);
+			position: absolute;
+			top: 3%;
+			right: 33%;
+		}
+		.lasts {
+			background-color: rgb(250, 215, 221);
+			width: 25%;
+			height: 30%;
+			padding: 20px 20px;
+			padding-top: 2px;
+			border: dotted rgba(138, 100, 106, 0.767);
+			position: absolute;
+			top: 3%;
+			right: 3%;
+		}
+		.more {
+			background-color: rgb(250, 215, 221);
+			width: 93%;
+			height: 25%;
+			padding: 20px 20px;
+			padding-top: 2px;
+			border: solid rgba(138, 100, 106, 0.767);
+			position: absolute;
+			top: 70%;
+			left: 2%;
+			right: 5%;
+			overflow-y: scroll;
+			font-size: 30px;
+		}
+
+		::-webkit-scrollbar {
+			display: none;
+		}
+
+		.drawings img:first-child {
+			width: 100px;
+			height: 100px;
+			z-index: 2;
+			position: absolute;
+			right: 4%;
+			top: 40%;
+			object-fit: cover;
+		}
+
+		.drawings img:nth-child(2) {
+			width: 100px;
+			height: 100px;
+			z-index: 2;
+			position: absolute;
+			right: 160px;
+			top: 40%;
+			object-fit: cover;
+		}
+
+		.drawings img:nth-child(3) {
+			width: 100px;
+			height: 100px;
+			z-index: 2;
+			position: absolute;
+			right: 23%;
+			top: 40%;
+			object-fit: cover;
+		}
+
+		.drawings img:nth-child(4) {
+			width: 100px;
+			height: 100px;
+			z-index: 2;
+			position: absolute;
+			right: 23%;
+			top: 49%;
+			object-fit: cover;
+		}
+
+		.drawings img:nth-child(5) {
+			width: 100px;
+			height: 100px;
+			z-index: 2;
+			position: absolute;
+			right: 160px;
+			top: 49%;
+			object-fit: cover;
+		}
+
+		.drawings img:last-child {
+			width: 100px;
+			height: 100px;
+			z-index: 2;
+			position: absolute;
+			right: 4%;
+			top: 49%;
+			object-fit: cover;
+		}
+
+		p.drawings-text {
+			position: absolute;
+			top: 34%;
+			right: 11%;
+			width: 20%;
+			height: 30px;
+			z-index: 10;
+			font-size: 30px;
+		}
+
+		.anolang img { 
+			position: absolute;
+			top: 24%;
+			right: 397px;
+			width: 320px;
+			height: 63px;
+			object-fit: cover;
+			border-style: groove;
+			border-width: 10px;
+		}
+
+
+	</style>
+</HEAD>
+
+<body>
+
+
+	
+	<div class="background">
+
+		<div class="title"> <h1>★⋆. ࿐࿔  ੈ✧̣̇˳·˖✶ ✦˚. ★⋆. ࿐࿔  ੈ✧̣̇˳·˖✶ ✦˚. ★⋆. ࿐࿔  ੈ✧̣̇˳·˖✶ ˚. ★</h1> </div>
+		
+	<div class="content">
+
+		<div class="bgcolor"></div>
+		<div></div>
+
+		<div class="sidebar"></div>
+		<br>
+
+		<div class="anolang">
+			<img src="https://i.pinimg.com/originals/26/ff/5e/26ff5e5641b3ee310785bffa7bea0fb4.gif">
+		</div>
+
+		<div class="photo-of-me">
+			<img src="http://i.pinimg.com/736x/46/aa/9a/46aa9adbc4ed929ea07593874a87b43d.jpg">
+			<img src="https://i.pinimg.com/736x/6d/60/44/6d604422bb7ddb2b52ade197224130ed.jpg">
+			<img src="https://i.pinimg.com/736x/5d/de/5b/5dde5bc47221cc12f2b97dfd1c9f5b50.jpg">
+
+		</div>
+
+		<p class="drawings-text">my drawings</p>
+
+			<div class="drawings">
+				<img src="https://i.pinimg.com/736x/d8/1e/0c/d81e0ca4ce3ef307be26d009ec8eb0ce.jpg">
+				<img src="https://i.pinimg.com/736x/35/8c/12/358c127a23247157fa08ea51ccb5014c.jpg">
+				<img src="https://i.pinimg.com/736x/40/0f/10/400f1069e6b297d31c7ff4dbe39bb251.jpg">
+				<img src="https://i.pinimg.com/736x/ed/eb/8c/edeb8c2a6b8734a10bb24b6407076118.jpg">
+				<img src="https://i.pinimg.com/736x/65/47/e3/6547e3e2b857dc7ad7327cf8de2e0a3a.jpg">
+				<img src="https://i.pinimg.com/736x/48/d6/ea/48d6ea369d49760dcd6da6d190345a60.jpg">
+			</div>	
+
+
+			<div class="mgahr">
+
+			</div>
+
+		<div class="aboutme">
+
+			<H1 align="center"> ABOUT ME </H1>
+			<hr>
+	
+			<p><BIG><STRONG>NAME:</STRONG></BIG> <SMALL>Christine Mae P. Antonio</SMALL></p> 
+	
+			<p><BIG><STRONG>NICKNAME:</STRONG></BIG> <SMALL>Chris / Tine</SMALL></p> 
+	
+			<p><BIG><STRONG>SECRET SUPERSTAR/ SUPERHERO IDENTITY:</STRONG></BIG> <SMALL>Batman</SMALL></p> 
+	
+			<p><BIG><STRONG>BIRTHDAY:</STRONG></BIG> <SMALL>August 29, 2007</SMALL></p> 
+	
+			<p><BIG><STRONG>AGE:</STRONG></BIG> <SMALL>19</SMALL></p> 
+	
+			<p><BIG><STRONG>GENDER:</STRONG></BIG><SMALL>female</SMALL></p> 
+	
+			<p><BIG><STRONG>BIRTHPLACE:</STRONG></BIG> <SMALL>Quezon city</SMALL></p> 
+	
+			<p><BIG><STRONG>MOTTO/SAYING:</BIG></STRONG> <SMALL>"Trust the process" </SMALL></p> 
+			
+		</div>
+	
+		<BR>
+		<BR>
+	
+		<div class="favorites">
+			<H1 align="center"> FAVORITES </H1>
+			<hr>
+	
+			 <BIG><STRONG> COLOR:</STRONG></BIG> <SMALL>yellow </SMALL> <br>
+	
+			<BIG><STRONG> SMELL:</STRONG></BIG> <SMALL>alcohol</SMALL> <br>
+	 
+			<BIG><STRONG> SOUND:</STRONG></BIG> <SMALL>rain</SMALL> <br>
+	
+			<BIG><STRONG> STRESS FOOD:</STRONG></BIG> <SMALL>isaw</SMALL> <br>
+	
+			<BIG><STRONG> WEEKEND ACTIVITY:</STRONG></BIG> <SMALL>thrifting</SMALL> <br>
+	
+			<BIG><STRONG> HIDING PLACE:</STRONG></BIG> <SMALL>secret</SMALL>  <br>
+	
+			<BIG><STRONG> HOBBIES:</STRONG></BIG> <SMALL>drawing and sewing</SMALL> <br>
+	
+			<BIG><STRONG> TV SERIES:</STRONG></BIG> <SMALL>slam dunk</SMALL> <br>
+	
+			<BIG><STRONG> MOVIE:</STRONG></BIG> <SMALL>whiskers away</SMALL> <br>
+	
+			<BIG><STRONG> BOOK:</STRONG></BIG> <SMALL>one punch man</SMALL> <br>
+	
+			<BIG><STRONG> BAND/SINGER:</STRONG></BIG> <SMALL>takayan</SMALL> <br>
+	
+			<BIG><STRONG> PAST TIME:</STRONG></BIG> <SMALL>walking</SMALL> <br>
+	
+			<BIG><STRONG> CELEBRITY:</STRONG></BIG> <SMALL>Glaiza de castro</SMALL> <br>
+	
+			<BIG><STRONG> SONG/GENRE:</STRONG></BIG> <SMALL> J-Pop, OPM </SMALL> <br>
+	
+			<BIG><STRONG> YOUR EXPRESSION:</STRONG></BIG> <SMALL>hah?</SMALL> <br>
+	
+		</div>	
+	
+		<div class="firsts">
+			<H1 align="center"> FIRSTS </H1>
+			<hr>
+	
+			<BIG><STRONG> BIG ACHIEVEMENTS:</STRONG></BIG> <SMALL>Graduate</SMALL>
+			<BR><br>
+			<BIG><STRONG> RISK I EVER TOOK:</STRONG></BIG> <SMALL>IDK</SMALL> 
+			<BR><br>
+			<BIG><STRONG> TIME I FELT COMPLETELY HAPPY:</STRONG></BIG> <SMALL>Got my first device</SMALL> 
+		</div>
+			
+	
+	
+		<BR>
+		<BR>
+		
+		<div class="lasts">
+			<H1 align="center"> LASTS </H1>
+			<hr>
+
+				<BIG><STRONG> BOOK THAT INSPIRE ME:</STRONG></BIG> <SMALL>none</SMALL>
+				<BR><BR>
+				 <BIG><STRONG> MOVIE I CRIED AT:</STRONG></BIG> <SMALL>The Lego Movie</SMALL>
+				<BR><BR>
+				 <BIG><STRONG> THINGS I DO BEFORE I SLEEP:</STRONG></BIG> <SMALL>Skincare</SMALL>
+				<BR><BR>
+				 <BIG><STRONG> ADVICE I GOT THAT WORKED:</STRONG></BIG> <SMALL>Others only care about how they look, so stop overthinking about your appearance.</SMALL> 
+
+		</div>
+	
+		<BR>
+		<BR>
+	
+		<div class="more">
+			<H1 > SAY SOMETHING ABOUT YOURSELF &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;˚₊‧꒰ა ☆ ໒꒱ ‧₊˚</H1>
+			<hr>
+	
+			<p> I have three friends that I was classmates with in 7th grade, we only got close during the pandemic after one of
+				them replied to a screenshot of a game that I posted. I have a cat and her name is sunny. I love playing badminton. I
+				also love eating lettuce alone with thousand island dressing. I dress up in lolita fashion, a j-fashion originated in
+				Harajuku, Japan; I gained interest in it last year and started wearing it this year. I find rain very calming; It
+				reminds me of when I was in elementary. My favorite pattern is horizontal stripes and my favorite fruits are strawberry and pear. 
+				I’m a very impulsive person and it has caused me to cut my hair extremely short multiple times and I regret the last time I did it
+				because it struck my confidence to become really low for months, I also have a problem on spending money because of it.
+				I had a classmate in jhs that was excellent in coding and he is one of the reasons why I want to study computer programming, 
+				as well as become academically outstanding student. I’ve always wanted to be a fashion designer and I wish to make a lot of garments that I’d wear every day.  </p>
+			
+		</div>
+	
+	</div>
+
+
+	</div>
+
+</body>
+</HTML>
